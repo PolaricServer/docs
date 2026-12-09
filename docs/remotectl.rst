@@ -61,12 +61,13 @@ MSG <userid> <message>
 
 
 
-Encryption of userids
+Encryption of userids 
 ---------------------
 
 From v. 2.8 of *Polaric-aprsd* we may *encrypt* userids to comply with privacy requirements and regulations. It is possible to specify in the setup for which other servers this form of encryption is to be used. If on, the userid is encrypted using AES/CBC with PKCS5Padding. The AES-key is generated from the secret key (the same as used for authenticating messages). We use BKDF2 with HmacSHA256. When encrypting userids, an initialisation vector is used, where the two first bytes are random and the third byte is the day of the year (modulo 256). These three bytes are used as a prefix on the encrypted userid. The resulting length is either 144 or 272 bits depending on the length of the id. The encrypted userid (prefixed) is encoded using base64.
 
-For details, see source code utils/OldEncryption.java. 
+For details, see source code utils/OldEncryption.java. This is *deprecated* and will be removed in the future.
+
 
 .. note::
  Before configuring aprsd to encrypt messages to be sent over amateur radio, be sure to check the HAM radio regulations in the country in question. 
