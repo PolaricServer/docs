@@ -7,8 +7,9 @@ The purpose of this protocol is that multiple APRS nodes (typically multiple ins
 * Aliases or tags associated with point objects (typically APRS stations identified by callsigns).
 * Alternative icons for APRS stations or objects, set manually
 * SAR-mode activation/deactivation
+* Chat messages between users
 
-The synchronisation is done via authenticated or encrypted APRS messages. Authentication/encryption is based on a shared key and sequence numbers. The nodes that synchronise form an overlay network in a strict hierarchy (tree structure).
+The synchronisation (or messaging) is done via authenticated or encrypted APRS messages. Authentication/encryption is based on a shared key and sequence numbers. The nodes that synchronise form an overlay network in a strict hierarchy (tree structure).
 
 
 Requests (commands)
@@ -53,11 +54,11 @@ RMNODE <ident>
     Announce that a node is closing down.
 
 
-Messaging
-^^^^^^^^^
+Messaging (chat)
+^^^^^^^^^^^^^^^
 
 MSG <userid> <message>
-    Send a short message to an user on the destination node. The userid 'user' can be used to mean the default user.
+    Send a short message to an user on the destination node. The userid 'user' can be used to mean the default user. This doesn't need CON.
 
 
 
