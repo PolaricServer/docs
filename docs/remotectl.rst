@@ -53,6 +53,14 @@ RMNODE <ident>
     Announce that a node is closing down.
 
 
+Messaging
+^^^^^^^^^
+
+MSG <userid> <message>
+    Send a short message to an user on the destination node. The userid 'user' can be used to mean the default user.
+
+
+
 Encryption of userids
 ---------------------
 
