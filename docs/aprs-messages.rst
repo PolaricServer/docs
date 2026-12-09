@@ -6,7 +6,7 @@ The Polaric-aprsd implement authenticated and encrypted APRS messaging. It suppo
 
 Messages have a *message-id*. Message-ids shouldn't be reused often. All messages are expected to be answered with an ACK or a REJ message. 
 
-Authtenticated or encrypted messsages can be used for commands or chat between users. See the *protocol for remote control* for more info.
+Authtenticated or encrypted messsages are used for commands or chat between users. See the *protocol for remote control* for more info.
 
 Authenticated APRS messages
 ---------------------------
